@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance machine status</title>
+<style>
+:root{--ink:#17211c;--mute:#5b6861;--line:#dde3df;--bg:#f5f7f5;--ok:#17693f;--bad:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:28px 16px 60px}
+h1{font-size:1.6rem;margin:0}
+p{margin:4px 0;color:var(--mute)}
+.counts{font-size:1.25rem;margin:20px 0;color:var(--ink)}
+.counts b{font-size:2rem}
+#notice{background:#fff1d6;color:#6b4300;padding:10px 14px;border-radius:8px;margin:16px 0}
+label{display:block;font-weight:600;margin-bottom:4px}
+input{width:100%;font:inherit;padding:10px 12px;border:1px solid #87938c;border-radius:8px;background:#fff}
+ul{list-style:none;margin:16px 0;padding:0;background:#fff;border:1px solid var(--line);border-radius:10px}
+li{display:grid;grid-template-columns:90px minmax(0,1fr) 190px;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+li:first-child{border-top:0}
+.name,.loc{overflow-wrap:anywhere}.name{font-weight:600}
+.loc,.ping{color:var(--mute);font-size:.9rem}
+.ping{text-align:right}
+.online{color:var(--ok);font-weight:700}.offline{color:var(--bad);font-weight:700}
+@media(max-width:600px){li{grid-template-columns:76px minmax(0,1fr)}.ping{grid-column:2;text-align:left}}
+</style>
+</head>
+<body><main>
+<h1>Attendance machine status</h1>
+<p id="asof">Loading…</p>
+<div id="notice" role="status" hidden></div>
+<p class="counts" id="counts"></p>
+<label for="q">Search machine or location</label>
+<input id="q" type="search">
+<ul id="list"></ul>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const time = s => s ? Date.parse(s.replaceAll('-', ' ') + ' +0530') : 0; // portal times are IST
+let data;
+
+function el(cls, text) {
+  const d = document.createElement('div');
+  d.className = cls;
+  d.textContent = text;
+  return d;
+}
+function notice(text) { $('notice').textContent = text; $('notice').hidden = !text; }
+
+function render() {
+  const all = data.machines, off = all.filter(m => m.status !== 'online').length;
+  $('asof').textContent = `Status as of ${data.asOf} IST`;
+  $('counts').innerHTML = `<b class="offline">${off}</b> offline &nbsp; <b class="online">${all.length - off}</b> online`;
+  const q = $('q').value.trim().toLowerCase();
+  const rows = all.filter(m => `${m.name} ${m.location}`.toLowerCase().includes(q))
+    .sort((a, b) => (a.status === 'online') - (b.status === 'online') || a.name.localeCompare(b.name));
+  $('list').replaceChildren(...rows.map(m => {
+    const li = document.createElement('li'), mid = document.createElement('div');
+    mid.append(el('name', m.name), el('loc', m.location));
+    li.append(el(m.status === 'online' ? 'online' : 'offline', m.status === 'online' ? 'Online' : 'Offline'),
+      mid, el('ping', m.lastPing ? `Last contact ${m.lastPing}` : 'No contact recorded'));
+    return li;
+  }));
+  if (!rows.length) $('list').append(el('loc', 'No machine matches that search.'));
+}
+
+async function load() {
+  try {
+    const r = await fetch('status.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+    render();
+    notice(Date.now() - time(data.asOf) > 10 * 60e3 ? 'This information is more than 10 minutes old. Machines may have changed since then.' : '');
+  } catch {
+    notice('Could not refresh the machine status. Trying again in a minute.');
+  }
+}
+$('q').addEventListener('input', () => data && render());
+load();
+setInterval(load, 60e3);
+</script>
+</body></html>

@@ -1,0 +1,395 @@
+{
+ "asOf": "29-Dec-2026 13:59:25",
+ "machines": [
+  {
+   "name": "AggarwalCollegeBallabgarh",
+   "location": "AggarwalCollegeBallabgarhWing1",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "AggarwalCollegeBallabgarh-Wing2",
+   "location": "AggarwalCollegeBallabgarh-Wing2",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "AravaliCollegeofEngineeringandManagement",
+   "location": "Aravali-PrincipalOffice",
+   "lastPing": "29-Dec-2026 13:59:23",
+   "status": "online"
+  },
+  {
+   "name": "AravaliCollegeofEngineeringandManagement",
+   "location": "AravaliCollegeofEngineeringandManagement-Reception",
+   "lastPing": "29-Dec-2026 09:32:39",
+   "status": "offline"
+  },
+  {
+   "name": "BRInternationalSchool",
+   "location": "BRInternationalSchool-Reception",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "Dalmiapuram",
+   "location": "Reception",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "DAVCCFBD",
+   "location": "DAVCCFBD",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "Essl TEST",
+   "location": "JMIT-AdminBlock2",
+   "lastPing": "06-Oct-2026 15:46:17",
+   "status": "offline"
+  },
+  {
+   "name": "GENSIS",
+   "location": "GENSIS",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "GNKC",
+   "location": "Reception",
+   "lastPing": "29-Dec-2026 13:58:43",
+   "status": "online"
+  },
+  {
+   "name": "Gurukul Kurukshetra",
+   "location": "Near Clerk Office",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "GuruNanakKhalsaCollegeYamunanagar",
+   "location": "GuruNanakKhalsaCollege",
+   "lastPing": "12-Dec-2026 12:19:24",
+   "status": "offline"
+  },
+  {
+   "name": "Hindu College of Pharmacy",
+   "location": "HinduCollegeOfPharmacy-OutsideFeeRoom",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "HinduArchitecher",
+   "location": "HinduArchitecher-Reception",
+   "lastPing": "27-Oct-2026 11:48:56",
+   "status": "offline"
+  },
+  {
+   "name": "HinduCollegeofEngineering",
+   "location": "HinduCollegeofEngineering-Reception",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "HinduCollegeSonipat",
+   "location": "HinduCollege-InfrontOfPrincipalOffice",
+   "lastPing": "22-Sep-2026 11:54:47",
+   "status": "offline"
+  },
+  {
+   "name": "HinduInstituteOfManagementSonipat",
+   "location": "HinduInstituteOfManagement-AccountOffice",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "HinduKanyaVidyalaya",
+   "location": "HinduKanyaVidyalaya",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "HINDUVIDYAPEETH",
+   "location": "HinduVidyapeeth",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "HinduVidyapeethSeniorWing",
+   "location": "HinduVidyapeethSeniorWing",
+   "lastPing": "26-Aug-2026 13:56:05",
+   "status": "offline"
+  },
+  {
+   "name": "JMIETI",
+   "location": "JMIETI",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "JMIT 403",
+   "location": "SJPMLIET-Reception",
+   "lastPing": "15-Oct-2026 16:41:39",
+   "status": "offline"
+  },
+  {
+   "name": "JMIT AdminBlock1",
+   "location": "JMIT-AdminBlock1",
+   "lastPing": "29-Dec-2026 13:59:23",
+   "status": "online"
+  },
+  {
+   "name": "KalpVrikshPublicSchool",
+   "location": "KalpVrikshPublicSchool",
+   "lastPing": "23-Nov-2026 16:08:28",
+   "status": "offline"
+  },
+  {
+   "name": "LBSM",
+   "location": "LBSM",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "MaharanaPratapPublicSchoolCitySection",
+   "location": "MaharanaPratap(CitySection)",
+   "lastPing": "29-Dec-2026 08:23:34",
+   "status": "offline"
+  },
+  {
+   "name": "MAIMT Machine1",
+   "location": "MAIMT-PrincipalOffice",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "MalviyaSikshaSadan",
+   "location": "MalviyaSikshaSadan-Reception",
+   "lastPing": "22-Dec-2026 11:20:57",
+   "status": "offline"
+  },
+  {
+   "name": "MDCollege",
+   "location": "MDCollege-Reception",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "Milestone",
+   "location": "Milestone-Reception",
+   "lastPing": "29-Dec-2026 10:10:08",
+   "status": "offline"
+  },
+  {
+   "name": "MPPS Sector 7",
+   "location": "Near Auditorium",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "MRM Middle School",
+   "location": "MRM-Reception",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "MRRA Kharindwa",
+   "location": "Principal Office",
+   "lastPing": "29-Dec-2026 12:33:25",
+   "status": "offline"
+  },
+  {
+   "name": "MukandLalPublicSchool",
+   "location": "MukandLalPublicSchool-Reception",
+   "lastPing": "29-Dec-2026 13:59:05",
+   "status": "online"
+  },
+  {
+   "name": "MukandLalPublicSchool2",
+   "location": "MukandLalPublicSchool-JrBlock",
+   "lastPing": "29-Dec-2026 13:59:21",
+   "status": "online"
+  },
+  {
+   "name": "MukandPublicSchool",
+   "location": "MPSModelTown",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "NBGSM Campus",
+   "location": "NBGSMCampus",
+   "lastPing": "02-Dec-2026 13:29:13",
+   "status": "offline"
+  },
+  {
+   "name": "NBGSM City Campus",
+   "location": "NBGSMCityCampus",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "PIET-Block B",
+   "location": "PIET-BLOCKB",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "PIET-Block G",
+   "location": "PIET-BLOCKG",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "PIET-NCR",
+   "location": "PIET-NCR",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "PIET-OUTSIDEADMIN",
+   "location": "PIET-outsideADMIN",
+   "lastPing": "29-Dec-2026 13:55:02",
+   "status": "online"
+  },
+  {
+   "name": "PIET-PVR",
+   "location": "PIET-PVR",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "PIET-Reception-1",
+   "location": "PIET-RECEPTION1",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "PIET-Reception-2",
+   "location": "PIET-RECEPTION2",
+   "lastPing": "29-Dec-2026 13:59:17",
+   "status": "online"
+  },
+  {
+   "name": "PIET-Registrar Office",
+   "location": "PIET-REGISTAROFFICE",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "PIET-Transport office",
+   "location": "PIET-TRANSPORTOFFICE",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "PKGCollegeofEngineeringandTechnology",
+   "location": "PKGCollegeofEngineeringandTechnology-Reception",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "PuranMurtiGlobalSchool",
+   "location": "NearFrontDesk",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "PuranMurtiVidyapeeth",
+   "location": "NearAccountOffice",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "RedCrossHinduInstituteForEducationandRehabilitationofMentallyChallengedChildren",
+   "location": "RCHIFERMCC",
+   "lastPing": "16-Oct-2026 09:14:27",
+   "status": "offline"
+  },
+  {
+   "name": "SaraswatiLaw",
+   "location": "SaraswatiLaw",
+   "lastPing": "",
+   "status": "offline"
+  },
+  {
+   "name": "SCR Panipat",
+   "location": "SirChhotuRamHeritageSchool-Reception",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "SethJaiParkashMukandLalInstituteofEngineeringandTechnology",
+   "location": "SJPMLIET-Reception",
+   "lastPing": "19-Oct-2026 16:54:42",
+   "status": "offline"
+  },
+  {
+   "name": "ShahSatnamJiGirlsCollege",
+   "location": "ShahSatnamJiGirls",
+   "lastPing": "29-Dec-2026 13:58:51",
+   "status": "online"
+  },
+  {
+   "name": "SJPP DAMLA",
+   "location": "SJPP",
+   "lastPing": "29-Dec-2026 13:59:08",
+   "status": "online"
+  },
+  {
+   "name": "SMHinduSeniorSecondarySchool",
+   "location": "SMHinduSeniorSecondarySchool-reception",
+   "lastPing": "27-Nov-2026 12:49:59",
+   "status": "offline"
+  },
+  {
+   "name": "SNCFLudhiana",
+   "location": "SNCFLudhiana-Reception",
+   "lastPing": "29-Dec-2026 13:59:25",
+   "status": "online"
+  },
+  {
+   "name": "SPS Damla",
+   "location": "SPS Damla",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "SushilaModelSchool",
+   "location": "SushilaModelSchool",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "THCPNP",
+   "location": "THCPNP",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "TIMT",
+   "location": "TIMT",
+   "lastPing": "29-Dec-2026 13:58:56",
+   "status": "online"
+  },
+  {
+   "name": "UniversalAcademySchool",
+   "location": "UniversalAcademySchool",
+   "lastPing": "29-Dec-2026 13:59:24",
+   "status": "online"
+  },
+  {
+   "name": "Vedashree",
+   "location": "Vedashree",
+   "lastPing": "12-Aug-2026 10:20:53",
+   "status": "offline"
+  },
+  {
+   "name": "YaduvanshiSikshaNiketan-GurugramSetor33",
+   "location": "YaduvanshiSikshaNiketan-GurugramSector33Reception",
+   "lastPing": "",
+   "status": "offline"
+  }
+ ]
+}
